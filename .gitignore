@@ -1,0 +1,8 @@
+credentials.json
+tokens/
+scheduled_drafts.json
+target/
+.settings/
+.classpath
+.project
+*.class
